@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criar material | Doe & Leia</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <header>
+        <nav aria-label="Navegação principal">
+            <a href="./index.html" class="logo">
+                <img src="./assets/images/logo.svg" alt="Doe & Leia">
+                <span>Doe & Leia</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="./index.html">Início</a>
+                <a href="./materiais.html">Materiais</a>
+                <a href="./solicitacoes-usuario.html">Minhas Solicitações</a>
+                <a href="./doacoes.html">Minhas Doações</a>
+            </div>
+
+            <div class="nav-actions">
+                <a href="./entrar.html">Entrar</a>
+                <a href="./cadastro.html">Cadastrar</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="page-header">
+            <h1>Cadastrar material</h1>
+            <p>Adicione um livro ou material educacional para deixá-lo disponível.</p>
+        </div>
+
+        <section>
+            <div class="section-header">
+                <h2>Informações do material</h2>
+                <p>Preencha os principais dados do material que você quer disponibilizar.</p>
+            </div>
+
+            <form class="material-form">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="title">Título do material</label>
+                        <input type="text" id="title" name="title" placeholder="Digite o título do material" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="author">Autor</label>
+                        <input type="text" id="author" name="author" placeholder="Digite o nome do autor" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="category">Categoria</label>
+                        <select id="category" name="category" required>
+                            <option value="">Selecione uma categoria</option>
+                            <option value="livros">Livros</option>
+                            <option value="apostilas">Apostilas</option>
+                            <option value="outros">Outros</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="condition">Condição do material</label>
+                        <select id="condition" name="condition" required>
+                            <option value="">Selecione a condição</option>
+                            <option value="novo">Novo</option>
+                            <option value="bom">Bom estado</option>
+                            <option value="usado">Usado</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="location">Localização</label>
+                        <select id="location" name="location" required>
+                            <option value="">Selecione a localização</option>
+                            <option value="biblioteca">Biblioteca</option>
+                            <option value="campus">Campus</option>
+                            <option value="comunidade">Comunidade</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group form-group-full">
+                        <label for="description">Descrição</label>
+                        <textarea id="description" name="description" rows="5" placeholder="Descreva o material..."
+                            required></textarea>
+                    </div>
+
+                    <div class="form-group form-group-full">
+                        <label for="image">Imagem</label>
+                        <input type="file" id="image" name="image" accept="image/*">
+                        <small>Adicione uma imagem para ajudar a identificar o material.</small>
+                    </div>
+
+                    <div class="form-group form-group-full">
+                        <label for="additional-info">Informações adicionais</label>
+                        <textarea id="additional-info" name="additional-info" rows="4"
+                            placeholder="Acrescente algum detalhe que ajude a identificar o material..."></textarea>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <a href="./doacoes.html" class="button button-secondary">Cancelar</a>
+                    <button type="submit" class="button">Salvar e publicar</button>
+                </div>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Doe & Leia. Todos os direitos reservados.</p>
+    </footer>
+</body>
+
+</html>

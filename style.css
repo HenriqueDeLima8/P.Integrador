@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+@import url('./assets/modules/base.css');
+@import url('./assets/modules/login.css');
+@import url('./assets/modules/user.css');
+@import url('./assets/modules/gestao.css');
+@import url('./assets/modules/material.css');
+@import url('./assets/modules/painel.css');
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --font-primary: 'Poppins', sans-serif;
+    --font-highlight: 'Lora', serif;
+
+
+    --font-regular: 400;
+    --font-medium: 500;
+    --font-semibold: 600;
+    --font-bold: 700;
+
+    --primary: #D94A3D;
+    --secondary: #F28C28;
+    --accent: #FFC857;
+
+    --background: #FAF7F5;
+    --text: #292524;
+    --white: #FFFFFF;
+}
+
+body {
+    font-family: var(--font-primary);
+    font-weight: var(--font-regular);
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-primary);
+    font-weight: var(--font-bold);
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+h4 {
+    font-size: 1.25rem;
+}
+
+h5 {
+    font-size: 1.125rem;
+}
+
+h6 {
+    font-size: 1rem;
+}
+
+p {
+    font-family: var(--font-primary);
+    font-weight: var(--font-regular);
+}
+
+small {
+    font-family: var(--font-primary);
+    font-weight: var(--font-regular);
+}
+
+button,
+input,
+textarea,
+select {
+    font-family: var(--font-primary);
+}
+
+button,
+input,
+textarea,
+select {
+    font-size: 1rem;
+}
+
+button,
+a,
+input,
+textarea,
+select {
+    -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 3px solid rgba(217, 74, 61, 0.3);
+    outline-offset: 2px;
+}
+
+button {
+    font-weight: var(--font-semibold);
+}
+
+/*  */
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    width: 100%;
+}
+
+main {
+    width: 80%;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex: 1;
+}
+
+footer {
+    width: 100%;
+}
