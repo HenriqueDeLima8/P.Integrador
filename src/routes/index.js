@@ -1,0 +1,22 @@
+const express = require("express");
+const autenticacaoRotas = require("./autenticacaoRotas");
+const categoriaRotas = require("./categoriaRotas");
+const materialRotas = require("./materialRotas");
+const solicitacaoRotas = require("./solicitacaoRotas");
+const usuarioRotas = require("./usuarioRotas");
+const administracaoRotas = require("./administracaoRotas");
+const Denuncia = require("../controllers/denunciaController");
+const Relatorio = require("../controllers/relatorioController");
+const { autenticar } = require("../middlewares/autenticacao");
+const { rotaAssincrona } = require("../utils/rotaAssincrona");
+
+const rotas = express.Router();
+rotas.use("/auth", autenticacaoRotas);
+rotas.use("/categories", categoriaRotas);
+rotas.use("/materials", materialRotas);
+rotas.use("/requests", solicitacaoRotas);
+rotas.use("/admin", administracaoRotas);
+rotas.use(usuarioRotas);
+rotas.get("/stats", rotaAssincrona(Relatorio.obterResumoPublico));
+rotas.post("/reports", autenticar, rotaAssincrona(Denuncia.criar));
+module.exports = rotas;
