@@ -1,0 +1,277 @@
+.admin-page {
+  background: #f7f3f0;
+}
+
+.admin-header {
+  position: sticky;
+  z-index: 100;
+  top: 0;
+  box-shadow: 0 1px 12px rgba(61, 47, 42, 0.06);
+}
+
+.admin-header nav {
+  max-width: 1320px;
+}
+
+.admin-brand {
+  margin-left: -1rem;
+  padding-left: 1rem;
+  border-left: 1px solid #e7ded8;
+}
+
+.admin-brand span,
+.eyebrow {
+  color: var(--primary);
+  font-size: 0.75rem;
+  font-weight: var(--font-bold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.admin-nav {
+  gap: 0.35rem;
+}
+
+.admin-nav a {
+  padding: 0.55rem 0.8rem;
+  border-radius: 7px;
+  color: #57534e;
+}
+
+.admin-nav a:hover {
+  background: #fff4ee;
+}
+
+.admin-nav a[aria-current="page"] {
+  background: #fce8e5;
+  color: var(--primary);
+  font-weight: var(--font-semibold);
+}
+
+.admin-main {
+  width: 92%;
+  max-width: 1320px;
+  padding-top: 3rem;
+}
+
+.admin-page-header {
+  max-width: none;
+  margin-bottom: 2rem;
+}
+
+.admin-page-header .eyebrow {
+  display: inline-block;
+  margin-bottom: 0.65rem;
+}
+
+.admin-page-header h1 {
+  margin-bottom: 0.5rem;
+}
+
+.admin-panel {
+  padding: 1.5rem;
+  background: var(--white);
+  border: 1px solid #e9e1dc;
+  border-radius: 12px;
+  box-shadow: 0 8px 28px rgba(61, 47, 42, 0.04);
+}
+
+.admin-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.admin-filter {
+  grid-template-columns: minmax(220px, 2fr) 1fr 1fr auto;
+  margin-bottom: 1.25rem;
+  padding: 0;
+  background: transparent;
+  border: none;
+}
+
+.admin-stats article,
+.admin-stats .stat-card {
+  position: relative;
+  min-height: 145px;
+  padding: 1.5rem;
+  overflow: hidden;
+  background: linear-gradient(145deg, #fff, #fffaf7);
+  border: 1px solid #eadfd8;
+  border-radius: 12px;
+}
+
+.admin-stats article::after {
+  position: absolute;
+  right: -24px;
+  bottom: -30px;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: rgba(217, 74, 61, 0.08);
+  content: "";
+}
+
+.admin-stats strong {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: var(--primary);
+  font-size: 2rem;
+}
+
+.admin-stats span {
+  color: #6f6863;
+  font-size: 0.88rem;
+}
+
+.admin-stat-label {
+  display: block;
+  margin-bottom: 1rem;
+  color: #8b817b;
+  font-size: 0.75rem;
+  font-weight: var(--font-semibold);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.loading-state,
+.empty-state {
+  padding: 2rem;
+  color: #78716c;
+  text-align: center;
+}
+
+.empty-state strong {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: var(--text);
+}
+
+.empty-state p {
+  margin: 0;
+}
+
+.user-table-container {
+  box-shadow: none;
+}
+
+.user-table th:last-child,
+.user-table td:last-child {
+  text-align: right;
+}
+
+.user-table .user-actions {
+  justify-content: flex-end;
+}
+
+.user-since {
+  display: block;
+  margin-top: 0.2rem;
+  color: #8b817b;
+  font-size: 0.7rem;
+}
+
+.moderation-list {
+  gap: 1.25rem;
+}
+
+.report-card {
+  box-shadow: 0 5px 18px rgba(61, 47, 42, 0.035);
+}
+
+.report-reason {
+  margin: 0;
+  padding: 1rem;
+  border-left: 3px solid #f0b4ad;
+  background: #fffaf8;
+  color: #57534e;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.report-info {
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 1rem;
+}
+
+.report-status.status-archived {
+  background: #eeeae7;
+  color: #655f5b;
+}
+
+.admin-setup-page header nav {
+  max-width: 920px;
+}
+
+.admin-setup-page .auth-card {
+  box-shadow: 0 12px 36px rgba(61, 47, 42, 0.07);
+}
+
+@media (max-width: 1050px) {
+  .admin-header nav {
+    flex-wrap: wrap;
+    gap: 0.75rem 1rem;
+    padding: 0.85rem 0;
+  }
+
+  .admin-nav {
+    order: 3;
+    width: 100%;
+    justify-content: flex-start;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    padding-bottom: 0.2rem;
+  }
+
+  .admin-nav a {
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 760px) {
+  .admin-main {
+    width: 94%;
+  }
+
+  .admin-panel {
+    padding: 1rem;
+  }
+
+  .admin-filter {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .admin-filter input,
+  .admin-filter button {
+    grid-column: 1 / -1;
+  }
+
+  .report-info {
+    grid-template-columns: 1fr;
+  }
+
+  .report-info div + div {
+    border-left: none;
+    border-top: 1px solid #eee5df;
+  }
+}
+
+@media (max-width: 520px) {
+  .admin-brand {
+    display: none;
+  }
+
+  .admin-filter {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-filter input,
+  .admin-filter button {
+    grid-column: auto;
+  }
+
+  .admin-page .nav-actions span {
+    display: none;
+  }
+}

@@ -1,0 +1,208 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+@import url("./assets/modules/base.css");
+@import url("./assets/modules/login.css");
+@import url("./assets/modules/user.css");
+@import url("./assets/modules/gestao.css");
+@import url("./assets/modules/material.css");
+@import url("./assets/modules/painel.css");
+@import url("./assets/modules/admin.css");
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --font-primary: "Poppins", sans-serif;
+  --font-highlight: "Lora", serif;
+
+  --font-regular: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+
+  --primary: #d94a3d;
+  --secondary: #f28c28;
+  --accent: #ffc857;
+
+  --background: #faf7f5;
+  --text: #292524;
+  --white: #ffffff;
+}
+
+body {
+  font-family: var(--font-primary);
+  font-weight: var(--font-regular);
+  background: var(--background);
+  color: var(--text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-primary);
+  font-weight: var(--font-bold);
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+h4 {
+  font-size: 1.25rem;
+}
+
+h5 {
+  font-size: 1.125rem;
+}
+
+h6 {
+  font-size: 1rem;
+}
+
+p {
+  font-family: var(--font-primary);
+  font-weight: var(--font-regular);
+}
+
+small {
+  font-family: var(--font-primary);
+  font-weight: var(--font-regular);
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: var(--font-primary);
+}
+
+button,
+input,
+textarea,
+select {
+  font-size: 1rem;
+}
+
+button,
+a,
+input,
+textarea,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid rgba(217, 74, 61, 0.3);
+  outline-offset: 2px;
+}
+
+button {
+  font-weight: var(--font-semibold);
+}
+
+/*  */
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  width: 100%;
+}
+
+main {
+  width: 80%;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex: 1;
+}
+
+footer {
+  width: 100%;
+}
+/* Feedback das operações funcionais (mantém a paleta visual existente). */
+.app-message {
+  position: fixed;
+  z-index: 1000;
+  top: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0.8rem 1.2rem;
+  border-radius: 0.5rem;
+  background: #216e4e;
+  color: #fff;
+  box-shadow: 0 4px 18px #0003;
+}
+.app-message[data-error="true"] {
+  background: #a83232;
+}
+.nav-actions span {
+  align-self: center;
+}
+.request-card {
+  margin: 1rem 0;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 0.5rem;
+}
+.request-card button {
+  margin: 0.6rem 0.4rem 0 0;
+}
+
+.terms-content {
+  max-width: 860px;
+  padding: 2rem;
+  background: var(--white);
+  border: 1px solid #eee5df;
+  border-radius: 10px;
+  box-shadow: 0 8px 28px rgba(61, 47, 42, 0.04);
+}
+
+.terms-content h2 {
+  margin: 2rem 0 0.65rem;
+  color: var(--text);
+  font-size: 1.2rem;
+}
+
+.terms-content h2:first-child {
+  margin-top: 0;
+}
+
+.terms-content p {
+  margin: 0;
+  color: #625b57;
+  line-height: 1.75;
+}
+
+.terms-content > p:last-child {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #eee5df;
+}
+
+@media (max-width: 600px) {
+  .terms-content {
+    padding: 1.25rem;
+  }
+}

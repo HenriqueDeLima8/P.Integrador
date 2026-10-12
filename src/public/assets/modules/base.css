@@ -1,0 +1,290 @@
+@import url("./home.css");
+
+header {
+  width: 100%;
+  background: var(--white);
+  border-bottom: 1px solid #eee5df;
+}
+
+header nav {
+  width: 90%;
+  max-width: 1200px;
+  min-height: 72px;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+
+  color: var(--text);
+  text-decoration: none;
+  font-size: 1.25rem;
+  font-weight: var(--font-bold);
+}
+
+.logo img {
+  width: 36px;
+  height: 36px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1.8rem;
+}
+
+.nav-links a {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: var(--font-medium);
+
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: var(--primary);
+}
+
+.nav-links a[aria-current="page"] {
+  color: var(--primary);
+  font-weight: var(--font-semibold);
+}
+
+.nav-links a:focus-visible,
+.nav-actions a:focus-visible,
+.logo:focus-visible {
+  color: var(--primary);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.nav-actions a {
+  padding: 0.55rem 1rem;
+  border-radius: 6px;
+
+  color: var(--text);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: var(--font-medium);
+
+  transition: all 0.2s ease;
+}
+
+.nav-actions a:hover {
+  color: var(--primary);
+}
+
+.nav-actions a:last-child {
+  background: var(--primary);
+  color: var(--white);
+}
+
+.nav-actions a:last-child:hover {
+  background: #c43f34;
+}
+
+@media (max-width: 860px) {
+  header nav {
+    flex-wrap: wrap;
+    padding: 1rem 0;
+    gap: 1rem;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.2rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .logo span {
+    display: none;
+  }
+
+  .nav-actions a {
+    padding: 0.45rem 0.7rem;
+  }
+}
+
+main {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 0;
+  flex: 1;
+}
+
+.page-header {
+  max-width: 720px;
+  margin-bottom: 3.5rem;
+}
+
+.page-header h1 {
+  margin: 0 0 0.75rem;
+  color: var(--text);
+  font-size: 2.5rem;
+  line-height: 1.2;
+}
+
+.page-header p {
+  margin: 0;
+  color: #78716c;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.page-header .button {
+  margin-top: 1.25rem;
+}
+
+main section {
+  margin-bottom: 4rem;
+}
+
+.section-header {
+  margin-bottom: 1.5rem;
+}
+
+.section-header h2 {
+  margin: 0 0 0.4rem;
+  color: var(--text);
+  font-size: 1.5rem;
+}
+
+.section-header p {
+  margin: 0;
+  color: #78716c;
+  font-size: 0.95rem;
+}
+
+.search-form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.75rem;
+
+  padding: 1.5rem;
+  background: var(--white);
+  border: 1px solid #eee5df;
+  border-radius: 10px;
+}
+
+.search-form label {
+  grid-column: 1 / -1;
+
+  color: var(--text);
+  font-size: 0.9rem;
+  font-weight: var(--font-semibold);
+}
+
+.search-form input {
+  width: 100%;
+  box-sizing: border-box;
+
+  padding: 0.8rem 1rem;
+  border: 1px solid #ddd5cf;
+  border-radius: 6px;
+
+  background: var(--background);
+  color: var(--text);
+  font-size: 0.9rem;
+  outline: none;
+}
+
+.search-form input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(217, 74, 61, 0.12);
+}
+
+.search-form button {
+  padding: 0.8rem 1.5rem;
+
+  border: none;
+  border-radius: 6px;
+
+  background: var(--primary);
+  color: var(--white);
+  cursor: pointer;
+
+  transition: background 0.2s ease;
+}
+
+.search-form button:hover {
+  background: #c43f34;
+}
+
+@media (max-width: 768px) {
+  main {
+    width: 90%;
+    padding: 3rem 0;
+  }
+
+  .page-header h1 {
+    font-size: 2rem;
+  }
+
+  .steps,
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .search-form {
+    grid-template-columns: 1fr;
+  }
+
+  .search-form button {
+    width: 100%;
+  }
+
+  main section {
+    margin-bottom: 3rem;
+  }
+}
+
+footer {
+  width: 100%;
+  margin-top: auto;
+  background: var(--white);
+  border-top: 1px solid #eee5df;
+}
+
+footer p {
+  margin: 0;
+  padding: 1.5rem 1rem;
+
+  text-align: center;
+  color: #78716c;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 520px) {
+  main {
+    padding: 2.5rem 0;
+  }
+
+  .page-header {
+    margin-bottom: 2.5rem;
+  }
+
+  .page-header h1 {
+    font-size: 1.75rem;
+  }
+
+  .section-header h2 {
+    font-size: 1.3rem;
+  }
+}
